@@ -22,7 +22,7 @@ py -m venv .venv
 py -m pip install -r requirements.txt
 ```
 
-В `config.json` вставь токен сообщества:
+Переименуй `config.example.json` в `config.json` и вставь токен сообщества:
 
 ```json
 {
